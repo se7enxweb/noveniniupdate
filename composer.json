@@ -46,6 +46,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "noveniniupdate",
         "ezpublish-legacy-extension-name": "noveniniupdate",
         "installer-name": "noveniniupdate"

@@ -283,3 +283,5 @@ fixes. 7x maintains it for Exponential.
 
 - Copyright (C) 2009 - 2012 Jean-Luc Nguyen, Jérôme Vieilledent - Noven
 - Copyright (C) 1998 - 2026 7x
+
+**Official status:** Officially Approved for Exponential 6.

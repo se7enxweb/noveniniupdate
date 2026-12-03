@@ -30,7 +30,8 @@ class noveniniupdateInfo
     {
         return array(
             'Name'      => '<a href="https://github.com/se7enxweb/noveniniupdate">Noven INI Update</a>',
-            'Version'   => '3.0.5',
+            'Version'   => '3.0.6',
+            'Official status'   => 'Approved',
             'Author'    => 'Jean-Luc Nguyen, Jérôme Vieilledent (Noven) and 7x',
             'Copyright' => 'Copyright &copy; 2009 - 2012 Jean-Luc Nguyen, Jérôme Vieilledent - Noven and 1998 - ' . date( 'Y' ) . ' 7x',
             'License'   => 'GNU General Public License v2.0',
